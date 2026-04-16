@@ -1,0 +1,84 @@
+{
+  "form_type": "Leak Test Inspection",
+  "description": "Schema for leak test / hydrostatic test inspection PDFs",
+  "fields": {
+    "inspection_date": {
+      "type": "date",
+      "format": "MM/DD/YYYY",
+      "description": "Date the inspection was performed"
+    },
+    "asset_number": {
+      "type": "text",
+      "description": "The KLRX asset identifier or tank car number"
+    },
+    "test_pressure": {
+      "type": "text",
+      "description": "Test pressure with unit (e.g., '150 PSI')"
+    },
+    "inspectors_name": {
+      "type": "text",
+      "description": "Name of the person who performed the inspection"
+    },
+    "level_of_cert": {
+      "type": "text",
+      "description": "Inspector certification level (e.g., Level I, Level II)"
+    },
+    "components": {
+      "type": "array",
+      "description": "Each tested component/part",
+      "items": {
+        "component": {
+          "type": "text",
+          "description": "Component name (e.g., LPT, Manway, Safety Valve)"
+        },
+        "l_method": {
+          "type": "text",
+          "description": "Leak test method used"
+        },
+        "torque_id": {
+          "type": "text",
+          "description": "Torque wrench ID"
+        },
+        "torque_test": {
+          "type": "boolean",
+          "description": "Whether torque test was performed"
+        },
+        "component_temp": {
+          "type": "number",
+          "description": "Component temperature during test"
+        },
+        "temp_uom": {
+          "type": "text",
+          "description": "Temperature unit",
+          "expected_values": ["F", "C"]
+        },
+        "test1_results": {
+          "type": "text",
+          "description": "First test result",
+          "expected_values": ["Pass", "Fail", "N/A"]
+        },
+        "test1_cc": {
+          "type": "text",
+          "description": "First test correction code"
+        },
+        "test1_rm": {
+          "type": "text",
+          "description": "First test remarks"
+        },
+        "test2_results": {
+          "type": "text",
+          "description": "Second test result",
+          "expected_values": ["Pass", "Fail", "N/A"]
+        },
+        "test2_cc": {
+          "type": "text",
+          "description": "Second test correction code"
+        },
+        "test2_rm": {
+          "type": "text",
+          "description": "Second test remarks"
+        }
+      }
+    }
+  }
+}

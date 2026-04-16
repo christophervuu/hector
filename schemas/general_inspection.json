@@ -1,0 +1,32 @@
+{
+  "form_type": "General Asset Inspection",
+  "description": "Schema for general asset condition inspection PDFs",
+  "fields": {
+    "inspection_date": {
+      "type": "date",
+      "format": "MM/DD/YYYY",
+      "description": "Date of inspection"
+    },
+    "asset_number": {
+      "type": "text",
+      "description": "Asset identifier"
+    },
+    "inspector_name": {
+      "type": "text",
+      "description": "Inspector name"
+    },
+    "location": {
+      "type": "text",
+      "description": "Inspection location or facility"
+    },
+    "overall_condition": {
+      "type": "text",
+      "description": "Overall condition assessment",
+      "expected_values": ["Good", "Fair", "Poor", "Critical"]
+    },
+    "notes": {
+      "type": "text",
+      "description": "General notes or comments"
+    }
+  }
+}

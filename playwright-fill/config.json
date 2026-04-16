@@ -1,0 +1,141 @@
+{
+  "workflow_name": "",
+  "description": "",
+  "target_url": "https://tops.kbxl.com/secur/Menugrid/Index",
+  "field_order": [
+    "test_pressure",
+    "inspection_date",
+    "save",
+    "component",
+    "123",
+    "torque_call",
+    "torque_test_da",
+    "save2",
+    "components"
+  ],
+  "fields": {
+    "123": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "Select ...\nHydrostatic\nImmersion\nLiquid Film\nN/A\nSelect ...",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(3) > input",
+      "tag": "input",
+      "type": "text"
+    },
+    "component": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "",
+      "options_observed": [],
+      "required": false,
+      "selector": "div:nth-of-type(2) > div:nth-of-type(1) > input",
+      "tag": "input",
+      "type": "text"
+    },
+    "inspection_date": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > kbxl-inspection-form-edit-header > div > div:nth-of-type(1) > form > div > div:nth-of-type(4) > p-calendar > span > input",
+      "tag": "input",
+      "type": "date"
+    },
+    "save": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > kbxl-inspection-form-edit-header > div > div:nth-of-type(2) > div > button",
+      "tag": "button",
+      "type": "click"
+    },
+    "save2": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "Select ...\n1 - Remove and Replace\n2 - Rebuild Component\n3 - Replace Component\nSelect ...",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(14) > button",
+      "tag": "button",
+      "type": "click"
+    },
+    "test_pressure": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "TEST PRESSURE",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > kbxl-inspection-form-edit-header > div > div:nth-of-type(1) > form > div > div:nth-of-type(3) > input",
+      "tag": "input",
+      "type": "text"
+    },
+    "torque_call": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(4) > p-calendar > span > input",
+      "tag": "input",
+      "type": "date"
+    },
+    "torque_test_da": {
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+      "label": "ui-btn",
+      "options_observed": [],
+      "required": false,
+      "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(5) > input",
+      "tag": "input",
+      "type": "checkbox"
+    },
+    "components": {
+      "type": "repeat",
+      "fields": {
+        "123": {
+          "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+          "label": "Select ...\nHydrostatic\nImmersion\nLiquid Film\nN/A\nSelect ...",
+          "options_observed": [],
+          "required": false,
+          "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(3) > input",
+          "tag": "input",
+          "type": "text"
+        },
+        "component": {
+          "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+          "label": "",
+          "options_observed": [],
+          "required": false,
+          "selector": "div:nth-of-type(2) > div:nth-of-type(1) > input",
+          "tag": "input",
+          "type": "text"
+        },
+        "save2": {
+          "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+          "label": "Select ...\n1 - Remove and Replace\n2 - Rebuild Component\n3 - Replace Component\nSelect ...",
+          "options_observed": [],
+          "required": false,
+          "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(14) > button",
+          "tag": "button",
+          "type": "click",
+          "use_last_match": true
+        },
+        "torque_call": {
+          "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+          "label": "",
+          "options_observed": [],
+          "required": false,
+          "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(4) > p-calendar > span > input",
+          "tag": "input",
+          "type": "date"
+        },
+        "torque_test_da": {
+          "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=00000000-0000-0000-0000-000000000000;assetId=fbb4c6dd-a326-42e2-a128-e3e43b0bc995;assetMark=KLRX;assetNbr=205082;inputAssetMark=null;inputAssetNumber=205082",
+          "label": "ui-btn",
+          "options_observed": [],
+          "required": false,
+          "selector": "kbxl-app-root > main > div > main > kbxl-inspection-form-edit > div > div > kbxl-inspection-form-edit-leak-test > div > div:nth-of-type(2) > div > p-table > div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > table > tfoot > tr > td:nth-of-type(5) > input",
+          "tag": "input",
+          "type": "checkbox"
+        }
+      }
+    }
+  }
+}

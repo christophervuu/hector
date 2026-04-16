@@ -1,0 +1,816 @@
+{
+  "fields": {
+    "NewLayoutName": {
+      "selector": "#NewLayoutName",
+      "frame": "main"
+    },
+    "searchVal": {
+      "selector": "#searchVal",
+      "frame": "main"
+    },
+    "enter_an_asset_number": {
+      "selector": "input:nth-of-type(1)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "koch_rail": {
+      "selector": "select:nth-of-type(1)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "koch_rail_2": {
+      "selector": "[role=\"listbox\"]:nth-of-type(1)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "bwsi": {
+      "selector": "select:nth-of-type(2)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "bwsi_2": {
+      "selector": "[role=\"listbox\"]:nth-of-type(2)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_7": {
+      "selector": "input:nth-of-type(4)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "testing_address": {
+      "selector": "input:nth-of-type(5)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "in": {
+      "selector": "select:nth-of-type(3)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "in_2": {
+      "selector": "[role=\"listbox\"]:nth-of-type(3)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_11": {
+      "selector": "input:nth-of-type(7)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "testing_facility": {
+      "selector": "input:nth-of-type(8)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "testing_city": {
+      "selector": "input:nth-of-type(9)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "testing_zip_code": {
+      "selector": "input:nth-of-type(10)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "major_class_10_18_dot_111a100w1": {
+      "selector": "select:nth-of-type(4)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "major_class_10_18_dot_111a100w1_2": {
+      "selector": "[role=\"listbox\"]:nth-of-type(4)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_17": {
+      "selector": "input:nth-of-type(12)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "test_pressure": {
+      "selector": "input:nth-of-type(13)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_19": {
+      "selector": "input:nth-of-type(14)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_20": {
+      "selector": "select:nth-of-type(5)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_21": {
+      "selector": "[role=\"listbox\"]:nth-of-type(5)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_22": {
+      "selector": "select:nth-of-type(6)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_23": {
+      "selector": "[role=\"listbox\"]:nth-of-type(6)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "select_hydrostatic_immersion_liquid_film_n_a_select": {
+      "selector": "input:nth-of-type(17)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_25": {
+      "selector": "input:nth-of-type(18)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ui_btn": {
+      "selector": "input:nth-of-type(19)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_27": {
+      "selector": "input:nth-of-type(20)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_28": {
+      "selector": "select:nth-of-type(7)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_29": {
+      "selector": "[role=\"listbox\"]:nth-of-type(7)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_30": {
+      "selector": "select:nth-of-type(8)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_31": {
+      "selector": "[role=\"listbox\"]:nth-of-type(8)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_32": {
+      "selector": "select:nth-of-type(9)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_33": {
+      "selector": "[role=\"listbox\"]:nth-of-type(9)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_34": {
+      "selector": "select:nth-of-type(10)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_35": {
+      "selector": "[role=\"listbox\"]:nth-of-type(10)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_36": {
+      "selector": "select:nth-of-type(11)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_37": {
+      "selector": "[role=\"listbox\"]:nth-of-type(11)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_38": {
+      "selector": "select:nth-of-type(12)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_39": {
+      "selector": "[role=\"listbox\"]:nth-of-type(12)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_40": {
+      "selector": "select:nth-of-type(13)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_41": {
+      "selector": "[role=\"listbox\"]:nth-of-type(13)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_42": {
+      "selector": "select:nth-of-type(14)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_43": {
+      "selector": "[role=\"listbox\"]:nth-of-type(14)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_44": {
+      "selector": "select:nth-of-type(15)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_45": {
+      "selector": "[role=\"listbox\"]:nth-of-type(15)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "inspector_s_name": {
+      "selector": "input:nth-of-type(30)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "level_of_cert": {
+      "selector": "input:nth-of-type(31)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_48": {
+      "selector": "input:nth-of-type(32)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "revision_number": {
+      "selector": "input:nth-of-type(33)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_50": {
+      "selector": "input:nth-of-type(34)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_51": {
+      "selector": "input:nth-of-type(35)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "internal_comments": {
+      "selector": "textarea:nth-of-type(1)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_53": {
+      "selector": "select:nth-of-type(16)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_54": {
+      "selector": "[role=\"listbox\"]:nth-of-type(16)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "select_pressure_gauge_temperature_gauge_testing_solution_test_gas_select": {
+      "selector": "input:nth-of-type(37)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_56": {
+      "selector": "input:nth-of-type(38)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ui_btn_2": {
+      "selector": "input:nth-of-type(39)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_58": {
+      "selector": "input:nth-of-type(40)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_59": {
+      "selector": "input:nth-of-type(41)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_60": {
+      "selector": "input:nth-of-type(42)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_61": {
+      "selector": "input:nth-of-type(43)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_62": {
+      "selector": "input:nth-of-type(44)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_63": {
+      "selector": "input:nth-of-type(45)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_64": {
+      "selector": "input:nth-of-type(46)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_65": {
+      "selector": "input:nth-of-type(47)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_66": {
+      "selector": "input:nth-of-type(48)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_67": {
+      "selector": "input:nth-of-type(49)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_68": {
+      "selector": "input:nth-of-type(50)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_69": {
+      "selector": "input:nth-of-type(51)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_70": {
+      "selector": "input:nth-of-type(52)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_71": {
+      "selector": "[role=\"textbox\"]:nth-of-type(1)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "cbc_blt_002": {
+      "selector": "input:nth-of-type(54)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "dqwi_4_9_5_12": {
+      "selector": "input:nth-of-type(55)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "en_4_05": {
+      "selector": "input:nth-of-type(56)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "er_blt_100": {
+      "selector": "input:nth-of-type(57)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ers_blt_01": {
+      "selector": "input:nth-of-type(58)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ffq_tr_v_029": {
+      "selector": "input:nth-of-type(59)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fm_0875": {
+      "selector": "input:nth-of-type(60)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fm_1192": {
+      "selector": "input:nth-of-type(61)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fm_234": {
+      "selector": "input:nth-of-type(62)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fms_050": {
+      "selector": "input:nth-of-type(63)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fp_tk_v_029": {
+      "selector": "input:nth-of-type(64)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_t_1029": {
+      "selector": "input:nth-of-type(65)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tilc_u_029": {
+      "selector": "input:nth-of-type(66)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tk_029": {
+      "selector": "input:nth-of-type(67)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tk_v_014": {
+      "selector": "input:nth-of-type(68)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tk_v_025": {
+      "selector": "input:nth-of-type(69)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tk_v_029": {
+      "selector": "input:nth-of-type(70)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_ttc_v_029": {
+      "selector": "input:nth-of-type(71)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fq_tx_11_079": {
+      "selector": "input:nth-of-type(72)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "fr_0875": {
+      "selector": "input:nth-of-type(73)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "frs_bt_001": {
+      "selector": "input:nth-of-type(74)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "gms_050": {
+      "selector": "input:nth-of-type(75)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "gq_hl_vl_029": {
+      "selector": "input:nth-of-type(76)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ite_9_707": {
+      "selector": "input:nth-of-type(77)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_7_07": {
+      "selector": "input:nth-of-type(78)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_702": {
+      "selector": "input:nth-of-type(79)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_706": {
+      "selector": "input:nth-of-type(80)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_707": {
+      "selector": "input:nth-of-type(81)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_708": {
+      "selector": "input:nth-of-type(82)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_727": {
+      "selector": "input:nth-of-type(83)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "itg_9_20749_708": {
+      "selector": "input:nth-of-type(84)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ittp_blt": {
+      "selector": "input:nth-of-type(85)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "k3": {
+      "selector": "input:nth-of-type(86)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "lrs_blt_03": {
+      "selector": "input:nth-of-type(87)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "marsh_l_001": {
+      "selector": "input:nth-of-type(88)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "n_018": {
+      "selector": "input:nth-of-type(89)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_002": {
+      "selector": "input:nth-of-type(90)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_bt_01": {
+      "selector": "input:nth-of-type(91)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_cit_blt": {
+      "selector": "input:nth-of-type(92)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_cit_btse": {
+      "selector": "input:nth-of-type(93)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_lt_001": {
+      "selector": "input:nth-of-type(94)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ndt_pro_blt": {
+      "selector": "input:nth-of-type(95)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "pg_010412": {
+      "selector": "input:nth-of-type(96)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "popi_105": {
+      "selector": "input:nth-of-type(97)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "psp_q_22": {
+      "selector": "input:nth-of-type(98)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "p_st_2_11_32": {
+      "selector": "input:nth-of-type(99)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "q1_t_1029": {
+      "selector": "input:nth-of-type(100)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "q2_24_16": {
+      "selector": "input:nth-of-type(101)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "qi_t_1028": {
+      "selector": "input:nth-of-type(102)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "qi_t_1029": {
+      "selector": "input:nth-of-type(103)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "qp_2_15_308": {
+      "selector": "input:nth-of-type(104)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "qp_223": {
+      "selector": "input:nth-of-type(105)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "qrsp_022": {
+      "selector": "input:nth-of-type(106)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_145": {
+      "selector": "input:nth-of-type(107)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_153": {
+      "selector": "input:nth-of-type(108)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_153_1": {
+      "selector": "input:nth-of-type(109)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_155": {
+      "selector": "input:nth-of-type(110)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_157": {
+      "selector": "input:nth-of-type(111)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_183": {
+      "selector": "input:nth-of-type(112)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_460": {
+      "selector": "input:nth-of-type(113)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "res_565": {
+      "selector": "input:nth-of-type(114)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "rsp_002": {
+      "selector": "input:nth-of-type(115)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "rsp_004": {
+      "selector": "input:nth-of-type(116)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "rsp_007": {
+      "selector": "input:nth-of-type(117)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sdp_blt": {
+      "selector": "input:nth-of-type(118)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sip_5_6_0": {
+      "selector": "input:nth-of-type(119)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sip_5_6_0_1": {
+      "selector": "input:nth-of-type(120)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sop_2_15_308": {
+      "selector": "input:nth-of-type(121)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sop_blt": {
+      "selector": "input:nth-of-type(122)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sop_lt_bt": {
+      "selector": "input:nth-of-type(123)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sri_qp_04_5": {
+      "selector": "input:nth-of-type(124)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_ip_203": {
+      "selector": "input:nth-of-type(125)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_ip_2032": {
+      "selector": "input:nth-of-type(126)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_qp527": {
+      "selector": "input:nth-of-type(127)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_rp_102": {
+      "selector": "input:nth-of-type(128)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_223": {
+      "selector": "input:nth-of-type(129)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_2230": {
+      "selector": "input:nth-of-type(130)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srs_cl_223": {
+      "selector": "input:nth-of-type(131)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsp_102": {
+      "selector": "input:nth-of-type(132)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsp_223": {
+      "selector": "input:nth-of-type(133)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srspr_223": {
+      "selector": "input:nth-of-type(134)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsq_223": {
+      "selector": "input:nth-of-type(135)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsqp": {
+      "selector": "input:nth-of-type(136)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsqp_222": {
+      "selector": "input:nth-of-type(137)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsqp_223": {
+      "selector": "input:nth-of-type(138)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsqp_234": {
+      "selector": "input:nth-of-type(139)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsqp_723": {
+      "selector": "input:nth-of-type(140)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "srsrp_102": {
+      "selector": "input:nth-of-type(141)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "sys_25900": {
+      "selector": "input:nth-of-type(142)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tc_100": {
+      "selector": "input:nth-of-type(143)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tcq004": {
+      "selector": "input:nth-of-type(144)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tes_153": {
+      "selector": "input:nth-of-type(145)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tilc_en_029": {
+      "selector": "input:nth-of-type(146)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tlp_lt_01": {
+      "selector": "input:nth-of-type(147)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tlp_lt_ca_1": {
+      "selector": "input:nth-of-type(148)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tlplto": {
+      "selector": "input:nth-of-type(149)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tmc_100": {
+      "selector": "input:nth-of-type(150)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tp_tilc_en_029": {
+      "selector": "input:nth-of-type(151)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tq_tic_v_029": {
+      "selector": "input:nth-of-type(152)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_10_0": {
+      "selector": "input:nth-of-type(153)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr6_100": {
+      "selector": "input:nth-of-type(154)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_nu_en_029": {
+      "selector": "input:nth-of-type(155)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trp_105": {
+      "selector": "input:nth-of-type(156)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trp1_125": {
+      "selector": "input:nth-of-type(157)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trph_05": {
+      "selector": "input:nth-of-type(158)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trpi_105": {
+      "selector": "input:nth-of-type(159)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trpi_114_0": {
+      "selector": "input:nth-of-type(160)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trrs_10_0": {
+      "selector": "input:nth-of-type(161)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trs_10_0": {
+      "selector": "input:nth-of-type(162)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trs_10_1": {
+      "selector": "input:nth-of-type(163)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "trs_180": {
+      "selector": "input:nth-of-type(164)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_t1lg_en_029": {
+      "selector": "input:nth-of-type(165)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_029": {
+      "selector": "input:nth-of-type(166)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_bn_029": {
+      "selector": "input:nth-of-type(167)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_0": {
+      "selector": "input:nth-of-type(168)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_009": {
+      "selector": "input:nth-of-type(169)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_019": {
+      "selector": "input:nth-of-type(170)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_020": {
+      "selector": "input:nth-of-type(171)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_021": {
+      "selector": "input:nth-of-type(172)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_024": {
+      "selector": "input:nth-of-type(173)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_027": {
+      "selector": "input:nth-of-type(174)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_029": {
+      "selector": "input:nth-of-type(175)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_031": {
+      "selector": "input:nth-of-type(176)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_039": {
+      "selector": "input:nth-of-type(177)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_063": {
+      "selector": "input:nth-of-type(178)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tr_tilc_en_069": {
+      "selector": "input:nth-of-type(179)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "tsp_002": {
+      "selector": "input:nth-of-type(180)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "ttp_blt": {
+      "selector": "input:nth-of-type(181)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "utc_153": {
+      "selector": "input:nth-of-type(182)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "utc_176": {
+      "selector": "input:nth-of-type(183)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    },
+    "field_202": {
+      "selector": "input:nth-of-type(184)",
+      "frame": "https://tops.kbxl.com/ngamapp/inspections/inspection-form-edit;formTypeName=LEAK%20TEST;formTypeId=c3b099b1-8df6-44f3-a963-405a2b76f7a3;serviceEventLocationId=8cefd594-4bf0-4088-a8c3-865d74dbe5b3;assetId=726cf0c8-7a5b-4980-b285-72c15e23520b;assetMark=KLRX;assetNbr=205085;inputAssetMark=null;inputAssetNumber=205085"
+    }
+  }
+}

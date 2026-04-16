@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Field Mapper</title>
+</head>
+<body>
+  <header>
+    <span class="title">Field Mapper</span>
+    <button id="toggle-btn" class="btn btn-primary">&#9654; Start Mapping</button>
+  </header>
+
+  <nav class="tab-bar">
+    <button class="tab-btn active" data-tab="mapping">Mapped Fields</button>
+    <button class="tab-btn" data-tab="preview">Data Preview</button>
+  </nav>
+
+  <!-- ── Mapped Fields tab ─────────────────────────────────────────────── -->
+  <div id="mapping-wrapper" class="tab-panel">
+    <div id="workflow-meta-form">
+      <input id="workflow-name-input" type="text" placeholder="Workflow name (e.g. Leak Test Entry)" />
+      <input id="workflow-desc-input" type="text" placeholder="Description (optional)" />
+    </div>
+    <div id="empty-state">
+      No fields mapped yet.<br>
+      Click &#8220;Start Mapping&#8221; then click any form field.
+    </div>
+    <ul id="field-list"></ul>
+    <!-- Group-as-repeat panel (shown only in group mode) -->
+    <div id="group-panel" class="hidden">
+      <div class="group-panel-title">&#9654;&#9654; Group as Repeat Row</div>
+      <div class="group-panel-hint">Check the fields that make up one row, then name the group.</div>
+      <input id="group-name-input" type="text" placeholder="group key (e.g. components)" autocomplete="off" />
+      <div class="group-panel-actions">
+        <button id="group-confirm-btn" class="btn btn-primary">&#10003; Create Group</button>
+        <button id="group-cancel-btn" class="btn btn-secondary">&#10005; Cancel</button>
+      </div>
+    </div>  </div>
+
+  <!-- ── Data Preview tab ──────────────────────────────────────────────── -->
+  <div id="preview-wrapper" class="tab-panel hidden">
+    <div id="preview-empty-state">
+      No data loaded.<br>
+      Click &#8220;Load Data&#8221; to paste field values.
+    </div>
+    <ul id="preview-list"></ul>
+
+    <div id="load-data-area">
+      <button id="load-data-btn" class="btn btn-secondary btn-full">&#8597; Load Data</button>
+      <div id="load-data-form" class="hidden">
+        <textarea id="load-data-input" placeholder='{ "inspection_date": "2026-04-08", "test_pressure": "150 PSI" }'></textarea>
+        <div class="load-data-actions">
+          <button id="load-data-save" class="btn btn-primary">Apply</button>
+          <button id="load-data-cancel" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <button id="export-btn" class="btn btn-secondary">&#11015; Export JSON</button>
+    <button id="group-btn" class="btn btn-accent hidden">&#9654;&#9654; Group Fields</button>
+    <button id="clear-btn" class="btn btn-danger">&#10005; Clear All</button>
+    <button id="fill-all-btn" class="btn btn-accent hidden">&#9654;&#9654; Fill All</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
